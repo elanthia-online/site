@@ -129,5 +129,6 @@ These live in their own repositories, not here:
 | ---------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
 | [shops.elanthia.online](https://shops.elanthia.online/)                            | [bodega](https://github.com/elanthia-online/bodega)                   |
 | [analytics.elanthia.online](https://analytics.elanthia.online/)                    | [analytics](https://github.com/elanthia-online/analytics)             |
+| [logviewer.elanthia.online](https://logviewer.elanthia.online/)                    | [logviewer](https://github.com/elanthia-online/logviewer)             |
 | [forums.archives.elanthia.online](https://forums.archives.elanthia.online/topics/) | [forums.archives](https://github.com/elanthia-online/forums.archives) |
 | [Lich 5 API docs](https://elanthia-online.github.io/lich-5-docs/)                  | [lich-5-docs](https://github.com/elanthia-online/lich-5-docs)         |
